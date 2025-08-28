@@ -6,7 +6,7 @@ The Live Chat Server includes a comprehensive admin dashboard that allows admini
 
 To access the admin dashboard:
 
-1. First, you need to create an admin user (see [Creating Admin Users](Creating-Admin-Users.md))
+1. First, you need to create an admin user (see [Creating Admin Users](Deployment-Guide.md#3-create-admin-user))
 2. Navigate to `http://your-domain.com/admin` (replace with your actual domain)
 3. Log in with your admin credentials
 
